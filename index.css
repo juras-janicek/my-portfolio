@@ -1,0 +1,25 @@
+
+.container .main_nav #home{
+    background-color: #4b5997;
+    border-radius: 10px;
+}
+.container .main_nav #home:hover{
+    background-color: #2d365d;
+    border-radius: 20px;
+}
+
+.container .main_text{
+    border: none;
+    margin-top: 40px;
+    background-color: #2e2e2e;
+    
+}
+.container .main_text .text {
+    margin-bottom: 20px;
+    color: #f1f1f1;
+}
+.container .main_text h1{
+    text-align: center;
+    margin-top: 10px;
+}
+

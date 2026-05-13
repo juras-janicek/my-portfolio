@@ -1,0 +1,8 @@
+.container .main_nav #projects{
+    background-color: #4b5997;
+    border-radius: 10px;
+}
+.container .main_nav #projects:hover{
+    background-color: #2d365d;
+    border-radius: 20px;
+}

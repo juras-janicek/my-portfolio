@@ -1,0 +1,40 @@
+.container .main_nav #contact{
+    background-color: #4b5997;
+    border-radius: 10px;
+}
+.container .main_nav #contact:hover{
+    background-color: #2d365d;
+    border-radius: 20px;
+}
+
+.container .main_contacts{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    border: none;   
+}
+.container .main_contacts i{
+    text-align: none;
+    padding: 10px;
+    border: none;
+}
+
+.container .main_contacts .intagram{
+    color: hsl(300, 79%, 34%);
+}
+.container .main_contacts .youtube{
+    color: hsl(0, 100%, 50%);
+}
+.container .main_contacts .tiktok{
+    color:hsl(277, 97%, 13%);
+}
+.container .main_contacts .twitch{
+    color: hsl(270, 98%, 24%);
+}
+.container .main_contacts .discord{
+    color: hsl(216, 89%, 60%);
+}
+.container .main_contacts .email{
+    color: hsl(0, 0%, 0%);
+}
